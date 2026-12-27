@@ -1,64 +1,52 @@
-<div align="center">
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Rainy night skyline with a terminal prompt: build --something-useful" />
+</p>
 
-<img src="assets/hero.svg" width="100%" alt="Mayuresh Shinde. Building things, exploring ideas, and making software useful. An animated night desk: a developer in headphones, a rainy city window, a cat, and a terminal typing: Building AI-powered products, Exploring intelligent systems, Turning ideas into working software, Learning by building." />
+<h2 align="center">Hi, I'm Mayuresh Shinde</h2>
+<p align="center"><b>Software Developer · AI Enthusiast · Open Source and Hackathons</b></p>
+<p align="center">Building things, exploring ideas, and making software useful.</p>
 
-</div>
+---
 
-<br>
+### About Me
 
-### About
+- **AI-powered products:** I build practical tools where AI solves a real problem, from staying focused to reading more comfortably.
+- **Full-stack and backend:** Interested in the whole path, from the interface to the services and data behind it.
+- **Cloud computing:** Exploring AWS, Google Cloud and serverless platforms such as Cloudflare Workers.
+- **Learning by building:** I experiment with emerging technologies by turning ideas into working software.
 
-I'm a software developer and AI enthusiast, interested in AI, full-stack development, backend engineering and cloud computing. I like building practical projects, experimenting with new technology, and spending time on open source and hackathons.
+### Projects
 
-<br>
+- **[Echo](https://github.com/Shriraj888/Echo)** · [Live demo](https://echo-hera.vercel.app)<br>
+  AI procrastination coach that uses voice cloning to step in when you drift off task.<br>
+  <sub>Sarvam AI · JavaScript · Chrome Extension</sub>
+- **Inclusive Read** · 2nd Runner-Up, IMACE Open Innovation Hackathon<br>
+  AI browser extension that improves web accessibility for neurodivergent readers.<br>
+  <sub>Gemma · JavaScript · Chrome Extension</sub>
+- **Eventwatch**<br>
+  Automated system that monitors university results and sends notifications.<br>
+  <sub>Cloudflare Workers · Automation</sub>
+- **Polar Science Portal**<br>
+  Digital knowledge repository for polar research and scientific media.<br>
+  <sub>Full-stack development · Cloud storage · Metadata management</sub>
 
-### Toolkit
+### Tech Stack
 
-<div align="center">
+<p>
+  <img src="https://skillicons.dev/icons?i=py,java,js,cpp" height="40" alt="Python, Java, JavaScript, C++" /><br>
+  <img src="https://skillicons.dev/icons?i=react,html,css" height="40" alt="React, HTML, CSS" /><br>
+  <img src="https://skillicons.dev/icons?i=aws,gcp,git,github,vercel,vscode" height="40" alt="AWS, Google Cloud, Git, GitHub, Vercel, VS Code" /><br>
+  <sub>Also: SQL</sub>
+</p>
 
-<sub>LANGUAGES &nbsp;·&nbsp; including SQL</sub><br>
-<img src="https://skillicons.dev/icons?i=py,java,js,cpp&theme=dark" height="40" alt="Python, Java, JavaScript, C++" />
+### GitHub Activity
 
-<br><br>
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=Dev-Mayuresh&theme=github_dark&show_icons=true&hide_border=true&hide_rank=true" width="32%" alt="GitHub statistics" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Dev-Mayuresh&theme=github_dark&layout=compact&hide_border=true" width="32%" alt="Top languages" />
+  <img src="https://streak-stats.demolab.com?user=Dev-Mayuresh&theme=github-dark-blue&hide_border=true" width="32%" alt="Contribution streak" />
+</p>
 
-<sub>DEVELOPMENT</sub><br>
-<img src="https://skillicons.dev/icons?i=react,html,css&theme=dark" height="40" alt="React, HTML, CSS" />
+---
 
-<br><br>
-
-<sub>CLOUD &amp; TOOLS</sub><br>
-<img src="https://skillicons.dev/icons?i=aws,gcp,git,github,vercel,vscode&theme=dark" height="40" alt="AWS, Google Cloud, Git, GitHub, Vercel, VS Code" />
-
-</div>
-
-<br>
-
-### Selected work
-
-<div align="center">
-
-<a href="https://github.com/Shriraj888/Echo"><img src="assets/echo.svg" width="49%" alt="Echo: AI procrastination coach using voice cloning. Built with Sarvam AI, JavaScript, Chrome Extension." /></a>
-<img src="assets/inclusive.svg" width="49%" alt="Inclusive Read: accessibility extension for neurodivergent readers. Gemma, JavaScript. 2nd Runner-Up, IMACE Open Innovation Hackathon." />
-<img src="assets/eventwatch.svg" width="49%" alt="Eventwatch: automated university result monitoring and notifications on Cloudflare Workers." />
-<img src="assets/polar.svg" width="49%" alt="Polar Science Portal: full-stack repository for polar research and media, with cloud storage and metadata." />
-
-<sub><a href="https://echo-hera.vercel.app">Try the Echo demo →</a></sub>
-
-</div>
-
-<br>
-
-### Activity
-
-<div align="center">
-
-<img src="https://github-stats-extended.vercel.app/api?username=Dev-Mayuresh&theme=github_dark&show_icons=true&hide_border=true&hide_rank=true&title_color=58A6FF&icon_color=E3B341&card_width=495" width="49%" alt="GitHub statistics for Dev-Mayuresh" />
-<img src="https://streak-stats.demolab.com?user=Dev-Mayuresh&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=E3B341&currStreakLabel=58A6FF" width="49%" alt="Contribution streak for Dev-Mayuresh" />
-
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Dev-Mayuresh&theme=github_dark&layout=compact&hide_border=true&title_color=58A6FF&card_width=495" width="49%" alt="Most used languages for Dev-Mayuresh" />
-
-</div>
-
-<br>
-
-<img src="assets/footer.svg" width="100%" alt="Somewhere between an idea and its implementation." />
+<p align="center"><i>"Somewhere between an idea and its implementation."</i></p>
