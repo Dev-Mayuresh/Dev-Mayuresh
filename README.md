@@ -15,20 +15,6 @@
 - **Cloud computing:** Exploring AWS, Google Cloud and serverless platforms such as Cloudflare Workers.
 - **Learning by building:** I experiment with emerging technologies by turning ideas into working software.
 
-### Projects
-
-- **[Echo](https://github.com/Shriraj888/Echo)** · [Live demo](https://echo-hera.vercel.app)<br>
-  AI procrastination coach that uses voice cloning to step in when you drift off task.<br>
-  <sub>Sarvam AI · JavaScript · Chrome Extension</sub>
-- **Inclusive Read** · 2nd Runner-Up, IMACE Open Innovation Hackathon<br>
-  AI browser extension that improves web accessibility for neurodivergent readers.<br>
-  <sub>Gemma · JavaScript · Chrome Extension</sub>
-- **Eventwatch**<br>
-  Automated system that monitors university results and sends notifications.<br>
-  <sub>Cloudflare Workers · Automation</sub>
-- **Polar Science Portal**<br>
-  Digital knowledge repository for polar research and scientific media.<br>
-  <sub>Full-stack development · Cloud storage · Metadata management</sub>
 
 ### Tech Stack
 
